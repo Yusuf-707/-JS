@@ -11,14 +11,17 @@ do {
 }while(num > 0)
 */
 
-// 2-work
+// 2-work updated
+
 
 /*
-for(let i = 0; i <= 5; i++) {
+for(let i = 1; i <= 10; i++) {
     let score = 5 * i
-    document.write(`<h1>${score}</h1>`)
+    console.log("5 * " + i + "=" + score);
+    
 }
 */
+
 
 // 3-work
 
@@ -39,19 +42,26 @@ if (secret == userNum) {
   document.write("<h1>Поздравляем! Вы угадали число!</h1>");
 }*/
 
-// 4-work
+
+// 4-work  updated
 
 /*
 let Num = prompt("Введите число")
-if (Num % 2 == 0) {
-    document.write("Привет мир!")
-}else {
-    document.write("Пока, мир!")
+let num = 1
+while (num < Num) {
+  if (num % 2 == 0) {
+      document.write("Привет мир!")
+  }else {
+      document.write("Пока, мир!")
+  }
+  num ++
 }
 */
 
 // 5-work
 
+
+/*
 let prm;
 let score = 0;
 do {
@@ -65,3 +75,4 @@ do {
   }
 } while (prm);
 alert("Общая сумма: " + score);
+*/
